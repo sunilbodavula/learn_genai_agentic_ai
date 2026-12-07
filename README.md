@@ -239,3 +239,19 @@ Error handling is essential for building reliable AI applications.
 Successfully implemented and tested a conversation-memory management workflow using Node.js and the Groq API.
 
 Next: Day 11 – Persistent AI Memory using PostgreSQL, including saving and retrieving conversation summaries across application restarts.
+
+## Day 11 — Persistent AI Memory with PostgreSQL
+
+### Completed
+- Created a dedicated `genai_memory` PostgreSQL database.
+- Created the `conversation_memories` table with a unique conversation ID.
+- Installed the Node.js `pg` package.
+- Configured PostgreSQL connection settings using environment variables.
+- Created a reusable PostgreSQL connection pool in `db.js`.
+- Tested the database connection successfully using `test-db.js`.
+
+### Next session
+- Implement `saveMemory()` and `getMemory()`.
+- Save and retrieve conversation summaries from PostgreSQL.
+- Integrate persistent memory with the conversation summarization workflow.
+- Test memory retrieval after restarting the application.
