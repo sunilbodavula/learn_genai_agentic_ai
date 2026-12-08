@@ -255,3 +255,25 @@ Next: Day 11 – Persistent AI Memory using PostgreSQL, including saving and ret
 - Save and retrieve conversation summaries from PostgreSQL.
 - Integrate persistent memory with the conversation summarization workflow.
 - Test memory retrieval after restarting the application.
+
+### Day 11 – PostgreSQL Persistent Memory
+
+**Topics Covered:**
+- Verified PostgreSQL database and conversation memory table.
+- Implemented persistent memory operations using Node.js and PostgreSQL.
+- Created reusable `saveMemory()` and `getMemory()` functions.
+- Used parameterized SQL queries to execute database operations safely.
+- Implemented `INSERT ... ON CONFLICT DO UPDATE` to prevent duplicate conversation records.
+- Tested memory insertion, retrieval, and updates successfully.
+
+**Hands-on Files:**
+- `memory.js`
+- `test-memory.js`
+
+**Learning Outcome:**
+
+Successfully implemented and tested PostgreSQL-based persistent memory operations for a GenAI application.
+
+**Next Session:**
+
+Integrate PostgreSQL persistent memory with the existing Groq conversation-summary application. Load previous summaries when a conversation starts and save updated summaries automatically.
